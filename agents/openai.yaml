@@ -1,0 +1,4 @@
+interface:
+  display_name: "人性真诚口播"
+  short_description: "把任意人性主题写成真诚、朴素、有行动建议的短视频口播稿"
+  default_prompt: "Use $human-nature-founder-talk to turn my topic into a sincere 60–90 second Chinese talking-head script."
